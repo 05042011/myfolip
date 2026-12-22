@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="2700" viewBox="0 0 1440 2700">
+<defs>
+ <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f97316"/><stop offset="1" stop-color="#ea580c"/></linearGradient>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff7ed"/><stop offset="1" stop-color="#fff"/></linearGradient>
+ <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="10" stdDeviation="15" flood-color="#7c2d12" flood-opacity=".09"/></filter>
+ <style>
+ .f{font-family:Inter,Arial,sans-serif}.title{font-size:43px;font-weight:800;fill:#1c1917}.h{font-size:23px;font-weight:750;fill:#1c1917}.body{font-size:17px;fill:#44403c}.muted{font-size:14px;fill:#78716c}.card{fill:#fff;stroke:#fed7aa;stroke-width:1}.accent{fill:#ea580c}
+ </style>
+</defs>
+<!-- PAGE 1 -->
+<rect width="1440" height="900" fill="url(#bg)"/><rect width="1440" height="82" fill="#fff"/>
+<g class="f">
+ <rect x="76" y="19" width="44" height="44" rx="14" fill="url(#accent)"/><path d="M88 32h20M88 41h20M88 50h13" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+ <text x="132" y="51" font-size="25" font-weight="800" fill="#1c1917">MY<tspan fill="#ea580c">FOLIO</tspan></text>
+ <text x="875" y="50" class="body">Bosh sahifa</text><text x="1000" y="50" class="body">Loyihalar</text><text x="1115" y="50" class="body">Men haqimda</text>
+ <rect x="1245" y="17" width="120" height="48" rx="13" fill="url(#accent)"/><text x="1270" y="47" font-size="15" font-weight="700" fill="#fff">Bog‘lanish</text>
+ <text x="84" y="166" font-size="14" font-weight="800" letter-spacing="2" fill="#ea580c">SALOM, MENING PORTFOLIOMGA XUSH KELIBSIZ!</text>
+ <text x="84" y="235" class="title">G‘oyalarni</text><text x="84" y="291" class="title">haqiqiy loyihalarga</text><text x="84" y="347" class="title">aylantiraman.</text>
+ <text x="84" y="397" class="body">Men Azizbek — web dizayn va dasturlashga qiziquvchi</text><text x="84" y="425" class="body">ijodkor o‘quvchiman. Bu yerda ishlarim bilan tanishing.</text>
+ <rect x="84" y="463" width="180" height="54" rx="14" fill="url(#accent)"/><text x="116" y="497" font-size="16" font-weight="700" fill="#fff">Loyihalarimni ko‘rish →</text>
+ <rect x="280" y="463" width="160" height="54" rx="14" fill="#fff" stroke="#fdba74"/><text x="316" y="497" class="body" font-weight="700">CV ko‘rish</text>
+ <rect x="820" y="120" width="510" height="440" rx="28" fill="#ffedd5"/>
+ <circle cx="1075" cy="285" r="120" fill="#fed7aa"/><circle cx="1075" cy="246" r="54" fill="#c2410c"/>
+ <path d="M972 420c12-86 194-86 206 0v48H972z" fill="#9a3412"/>
+ <circle cx="1075" cy="285" r="145" fill="none" stroke="#fb923c" stroke-width="2" stroke-dasharray="8 12"/>
+ <rect x="855" y="500" width="180" height="55" rx="14" fill="#fff" filter="url(#shadow)"/><text x="880" y="523" class="muted">Tajriba</text><text x="880" y="544" font-size="17" font-weight="800" fill="#ea580c">2+ yil o‘rganish</text>
+ <rect x="1130" y="145" width="150" height="55" rx="14" fill="#fff" filter="url(#shadow)"/><text x="1155" y="168" class="muted">Yo‘nalish</text><text x="1155" y="189" font-size="16" font-weight="800" fill="#ea580c">Frontend</text>
+ <text x="84" y="620" class="h">Men nimalar bilan shug‘ullanaman?</text>
+ <rect x="84" y="650" width="390" height="165" rx="20" class="card" filter="url(#shadow)"/><circle cx="125" cy="695" r="22" fill="#ffedd5"/><text x="116" y="703" font-size="22" fill="#ea580c">✦</text><text x="162" y="702" class="h">Web dizayn</text><text x="116" y="750" class="muted">Zamonaviy va qulay interfeyslar</text><text x="116" y="775" class="muted">yaratishga qiziqaman.</text>
+ <rect x="525" y="650" width="390" height="165" rx="20" class="card" filter="url(#shadow)"/><circle cx="566" cy="695" r="22" fill="#ffedd5"/><text x="557" y="703" font-size="22" fill="#ea580c">&lt;/&gt;</text><text x="603" y="702" class="h">Frontend</text><text x="557" y="750" class="muted">HTML, CSS va JavaScript bilan</text><text x="557" y="775" class="muted">veb sahifalar tuzaman.</text>
+ <rect x="966" y="650" width="390" height="165" rx="20" class="card" filter="url(#shadow)"/><circle cx="1007" cy="695" r="22" fill="#ffedd5"/><text x="998" y="703" font-size="22" fill="#ea580c">◇</text><text x="1044" y="702" class="h">Ijodkorlik</text><text x="998" y="750" class="muted">Yangi g‘oyalar va muammolarga</text><text x="998" y="775" class="muted">ijodiy yechim topaman.</text>
+ <text x="84" y="875" class="muted">01 / 03 · BOSH SAHIFA</text>
+</g>
+<!-- PAGE 2 -->
+<rect y="900" width="1440" height="900" fill="#fffaf5"/><rect y="900" width="1440" height="82" fill="#fff"/>
+<g class="f">
+ <rect x="76" y="919" width="44" height="44" rx="14" fill="url(#accent)"/><path d="M88 932h20M88 941h20M88 950h13" stroke="#fff" stroke-width="3" stroke-linecap="round"/><text x="132" y="951" font-size="25" font-weight="800" fill="#1c1917">MY<tspan fill="#ea580c">FOLIO</tspan></text>
+ <text x="875" y="950" class="body">Bosh sahifa</text><text x="1000" y="950" fill="#ea580c" font-size="17" font-weight="700">Loyihalar</text><text x="1115" y="950" class="body">Men haqimda</text>
+ <text x="84" y="1055" class="title">Tanlangan loyihalar</text><text x="84" y="1090" class="muted">O‘rgangan bilimlarim va amaliy ishlarim to‘plami.</text>
+ <rect x="84" y="1120" width="1272" height="54" rx="14" fill="#fff" stroke="#fed7aa"/>
+ <rect x="102" y="1129" width="112" height="36" rx="10" fill="#ea580c"/><text x="132" y="1153" font-size="14" font-weight="700" fill="#fff">Barchasi</text>
+ <text x="252" y="1153" class="muted">Web dizayn</text><text x="390" y="1153" class="muted">Frontend</text><text x="510" y="1153" class="muted">Boshqa</text>
+ <rect x="84" y="1210" width="395" height="390" rx="20" class="card" filter="url(#shadow)"/>
+ <rect x="104" y="1230" width="355" height="190" rx="14" fill="#ffedd5"/><rect x="133" y="1260" width="296" height="130" rx="10" fill="#fff"/><rect x="133" y="1260" width="296" height="25" rx="10" fill="#ea580c"/><rect x="151" y="1305" width="95" height="65" rx="7" fill="#fed7aa"/><rect x="260" y="1305" width="150" height="10" rx="5" fill="#fdba74"/><rect x="260" y="1327" width="120" height="8" rx="4" fill="#e7e5e4"/><rect x="260" y="1348" width="140" height="8" rx="4" fill="#e7e5e4"/>
+ <text x="112" y="1460" class="h">Study Planner</text><text x="112" y="1490" class="muted">O‘qish jarayonini rejalashtirish</text><rect x="112" y="1520" width="90" height="28" rx="8" fill="#ffedd5"/><text x="128" y="1539" font-size="12" fill="#c2410c">UI/UX</text><rect x="212" y="1520" width="90" height="28" rx="8" fill="#ffedd5"/><text x="231" y="1539" font-size="12" fill="#c2410c">Figma</text><text x="112" y="1575" font-size="14" font-weight="700" fill="#ea580c">Loyihani ko‘rish ↗</text>
+ <rect x="523" y="1210" width="395" height="390" rx="20" class="card" filter="url(#shadow)"/>
+ <rect x="543" y="1230" width="355" height="190" rx="14" fill="#ffedd5"/><rect x="574" y="1255" width="293" height="140" rx="12" fill="#fff"/><circle cx="625" cy="1300" r="22" fill="#fb923c"/><rect x="663" y="1288" width="160" height="10" rx="5" fill="#fed7aa"/><rect x="663" y="1310" width="120" height="8" rx="4" fill="#e7e5e4"/><rect x="596" y="1340" width="245" height="35" rx="8" fill="#fff7ed"/><rect x="610" y="1352" width="100" height="8" rx="4" fill="#fdba74"/>
+ <text x="551" y="1460" class="h">Creative Landing</text><text x="551" y="1490" class="muted">Mahsulot uchun promo sahifa</text><rect x="551" y="1520" width="90" height="28" rx="8" fill="#ffedd5"/><text x="567" y="1539" font-size="12" fill="#c2410c">Design</text><rect x="651" y="1520" width="90" height="28" rx="8" fill="#ffedd5"/><text x="670" y="1539" font-size="12" fill="#c2410c">HTML</text><text x="551" y="1575" font-size="14" font-weight="700" fill="#ea580c">Loyihani ko‘rish ↗</text>
+ <rect x="962" y="1210" width="395" height="390" rx="20" class="card" filter="url(#shadow)"/>
+ <rect x="982" y="1230" width="355" height="190" rx="14" fill="#ffedd5"/><rect x="1012" y="1255" width="295" height="140" rx="12" fill="#fff"/><rect x="1032" y="1275" width="255" height="24" rx="6" fill="#fed7aa"/><rect x="1032" y="1315" width="72" height="60" rx="7" fill="#fb923c"/><rect x="1118" y="1315" width="72" height="60" rx="7" fill="#fdba74"/><rect x="1204" y="1315" width="72" height="60" rx="7" fill="#fed7aa"/>
+ <text x="990" y="1460" class="h">Color Notes</text><text x="990" y="1490" class="muted">Ranglar va dizayn g‘oyalari</text><rect x="990" y="1520" width="90" height="28" rx="8" fill="#ffedd5"/><text x="1006" y="1539" font-size="12" fill="#c2410c">Frontend</text><rect x="1090" y="1520" width="90" height="28" rx="8" fill="#ffedd5"/><text x="1109" y="1539" font-size="12" fill="#c2410c">CSS</text><text x="990" y="1575" font-size="14" font-weight="700" fill="#ea580c">Loyihani ko‘rish ↗</text>
+ <rect x="84" y="1640" width="1272" height="90" rx="18" fill="#fff" stroke="#fed7aa"/><text x="118" y="1680" class="h">Yangi hamkorlikka ochiqman!</text><text x="118" y="1707" class="muted">Birgalikda foydali va qiziqarli loyihalar yaratamiz.</text><rect x="1115" y="1660" width="205" height="48" rx="12" fill="url(#accent)"/><text x="1154" y="1691" font-size="15" font-weight="700" fill="#fff">Bog‘lanish →</text>
+ <text x="84" y="1775" class="muted">02 / 03 · LOYIHALAR</text>
+</g>
+<!-- PAGE 3 -->
+<rect y="1800" width="1440" height="900" fill="url(#bg)"/><rect y="1800" width="1440" height="82" fill="#fff"/>
+<g class="f">
+ <rect x="76" y="1819" width="44" height="44" rx="14" fill="url(#accent)"/><path d="M88 1832h20M88 1841h20M88 1850h13" stroke="#fff" stroke-width="3" stroke-linecap="round"/><text x="132" y="1851" font-size="25" font-weight="800" fill="#1c1917">MY<tspan fill="#ea580c">FOLIO</tspan></text>
+ <text x="875" y="1850" class="body">Bosh sahifa</text><text x="1000" y="1850" class="body">Loyihalar</text><text x="1115" y="1850" class="body">Men haqimda</text>
+ <text x="84" y="1955" class="title">Portfolio ma’lumotlarini tahrirlash</text><text x="84" y="1990" class="muted">Profilingiz va loyihalaringiz haqidagi ma’lumotlarni kiriting.</text>
+ <rect x="84" y="2030" width="1272" height="590" rx="22" class="card" filter="url(#shadow)"/>
+ <text x="125" y="2080" class="h">Shaxsiy ma’lumotlar</text>
+ <text x="125" y="2130" class="body" font-weight="700">Ism va familiya</text><rect x="125" y="2145" width="545" height="56" rx="11" fill="#fffaf5" stroke="#fdba74"/><text x="148" y="2180" class="muted">Ismingizni kiriting</text>
+ <text x="720" y="2130" class="body" font-weight="700">Kasb yoki yo‘nalish</text><rect x="720" y="2145" width="545" height="56" rx="11" fill="#fffaf5" stroke="#fdba74"/><text x="743" y="2180" class="muted">Masalan: Frontend dasturchi</text>
+ <text x="125" y="2250" class="body" font-weight="700">Qisqacha ma’lumot</text><rect x="125" y="2265" width="1140" height="95" rx="11" fill="#fffaf5" stroke="#fdba74"/><text x="148" y="2302" class="muted">O‘zingiz haqingizda yozing...</text>
+ <text x="125" y="2410" class="body" font-weight="700">Loyiha nomi</text><rect x="125" y="2425" width="545" height="56" rx="11" fill="#fffaf5" stroke="#fdba74"/><text x="148" y="2460" class="muted">Loyiha nomini kiriting</text>
+ <text x="720" y="2410" class="body" font-weight="700">Texnologiyalar</text><rect x="720" y="2425" width="545" height="56" rx="11" fill="#fffaf5" stroke="#fdba74"/><text x="743" y="2460" class="muted">HTML, CSS, JavaScript...</text>
+ <text x="125" y="2525" class="body" font-weight="700">Loyiha tavsifi</text><rect x="125" y="2540" width="1140" height="45" rx="11" fill="#fffaf5" stroke="#fdba74"/><text x="148" y="2569" class="muted">Loyiha haqida qisqacha yozing</text>
+ <rect x="125" y="2588" width="175" height="0" rx="10" fill="url(#accent)"/>
+ <rect x="125" y="2600" width="180" height="0" rx="10" fill="#fff"/>
+ <rect x="125" y="2590" width="190" height="0" rx="10" fill="url(#accent)"/>
+ <text x="84" y="2675" class="muted">03 / 03 · QO‘SHISH VA TAHRIRLASH</text>
+</g>
+</svg>
